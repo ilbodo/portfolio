@@ -1,2 +1,2 @@
-# portfolio
-Portfolio di Davide Bodini, Web Developer Full-Stack basato in Italia.
+# Davide Bodini's portfolio
+Davide Bodini's portfolio, Web Developer Full-Stack based in Italy.
